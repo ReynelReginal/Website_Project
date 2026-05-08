@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teyvat Chronicle — Your Genshin Impact Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="ex3.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Teyvat Chronicle</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#guides" class="nav-link" data-section="guides">Guides</a></li>
+        <li><a href="#blog" class="nav-link" data-section="blog">Blog</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+    </div>
+
+    <div class="hero-img-placeholder placeholder-img hero-placeholder">
+      <div class="placeholder-label">Hero Image Placeholder<br /><span>Recommended: 1920×1080px</span></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Adventure Hub</div>
+      <h1 class="hero-title">Your Guide<br /><span class="hero-accent">To  Teyvat</span></h1>
+      <p class="hero-sub">Hi there explore character builds, tier lists, lore deep dives, event guides, and the latest news from across all seven nations of Teyvat.</p>
+      <button class="btn-explore" id="exploreBtn">
+        Start Exploring
+        <span class="btn-arrow">↓</span>
+      </button>
+    </div>
+    <div class="hero-scroll-hint">scroll to discover</div>
+  </section>
+
+  <!-- FEATURED CONTENTS -->
+  <section class="featured" id="featured">
+    <div class="section-header">
+      <span class="section-tag">✦ Featured</span>
+      <h2 class="section-title">Featured Contents</h2>
+      <p class="section-sub">Hand-picked guides and articles for all Travelers</p>
+    </div>
+    <div class="featured-grid" id="featuredGrid">
+
+      <article class="feat-card feat-card--large" data-target="guides">
+        <div class="feat-card__img placeholder-img">
+          <div class="placeholder-label"> <img src="https://i.pinimg.com/736x/76/09/15/760915deaa31a44602fde8db0cc7c9ee.jpg"><br /></div>
+          <div class="feat-card__badge">Guide</div>
+        </div>
+        <div class="feat-card__body">
+          <h3>Hu Tao Ultimate Guide: Best Builds, Weapons &amp; Artifacts 2025</h3>
+          <p>Everything you need to maximize Hu Tao's Pyro DPS — from talent priority to the best team comps at every investment level.</p>
+          <div class="feat-card__meta">
+            <span>By TravelerX</span>
+            <span>2025/04/01</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="feat-card" data-target="guides">
+        <div class="feat-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://hungrygeeks.com.ph/wp-content/uploads/2023/02/Windblume-Festival-1.jpg"><br /></div>
+          <div class="feat-card__badge badge--event">Event</div>
+        </div>
+        <div class="feat-card__body">
+          <h3>Windblume Festival 2026: Full Rewards &amp; Quest Walkthrough</h3>
+          <p>Complete every challenge and collect all primogems from this year's Mondstadt celebration.</p>
+          <div class="feat-card__meta"><span>By LuminaryLu</span><span>2025/03/28</span></div>
+        </div>
+      </article>
+
+      <article class="feat-card" data-target="blog">
+        <div class="feat-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse3.mm.bing.net/th/id/OIP.47ybit5g70Ksk0umyerl3wHaDt?pid=Api&P=0&h=220"><br /></div>
+          <div class="feat-card__badge badge--lore">Lore</div>
+        </div>
+        <div class="feat-card__body">
+          <h3>The History of Snezhnaya: What We Know So Far</h3>
+          <p>A deep dive into the mysterious Tsaritsa and the nation of ice that stands against the Archons.</p>
+          <div class="feat-card__meta"><span>By FrostQuill</span><span>2025/03/20</span></div>
+        </div>
+      </article>
+
+      <article class="feat-card" data-target="guides">
+        <div class="feat-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse2.mm.bing.net/th/id/OIP.VSAGlYCv3gu2SxO3nDhySQHaEK?pid=Api&P=0&h=220"><br /></div>
+          <div class="feat-card__badge">Guide</div>
+        </div>
+        <div class="feat-card__body">
+          <h3>Version 6.5 Abyss Floor 12 Clear Guide — F2P Friendly</h3>
+          <p>Team compositions and rotation tips that work without five-star weapons.</p>
+          <div class="feat-card__meta"><span>By AbyssalAce</span><span>2025/04/05</span></div>
+        </div>
+      </article>
+
+      <article class="feat-card" data-target="blog">
+        <div class="feat-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse2.mm.bing.net/th/id/OIP.lSZJJBt3nXec17_fpJFr6gHaFZ?pid=Api&P=0&h=220"><br /></div>
+          <div class="feat-card__badge badge--tier">Tier List</div>
+        </div>
+        <div class="feat-card__body">
+          <h3>April 2025 Character Tier List — All Roles Ranked</h3>
+          <p>Updated rankings for every character in the current meta including the latest banner additions.</p>
+          <div class="feat-card__meta"><span>By MetaMaven</span><span>2025/04/03</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- GUIDES SECTION -->
+  <section class="guides-section content-section" id="guides">
+    <div class="section-header">
+      <span class="section-tag">✦ Guides</span>
+      <h2 class="section-title">Character Guides</h2>
+      <p class="section-sub">In-depth breakdowns for every Traveler's favorite characters</p>
+    </div>
+    <div class="guides-grid">
+
+      <div class="guide-card">
+        <div class="guide-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse1.mm.bing.net/th/id/OIP.EjiuooHh9iYA-zzpSqCO4QHaDt?pid=Api&P=0&h=220"><br /></div>
+        </div>
+        <div class="guide-card__body">
+          <span class="guide-tag">Hydro · DPS</span>
+          <h3>Neuvillette Build Guide</h3>
+          <p>Hydro DPS powerhouse — optimal Dragon of Water setup for all spiral abyss floors.</p>
+          <a href="neuvillette-guide.html" class="read-more">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse2.mm.bing.net/th/id/OIP.4UB384wkDBL2tBHuTc-3YgHaEK?pid=Api&P=0&h=220"><br /></div>
+        </div>
+        <div class="guide-card__body">
+          <span class="guide-tag">Hydro · Support</span>
+          <h3>Furina Best Supports</h3>
+          <p>Which characters pair best with Fontaine's Archon? Team synergy explained.</p>
+          <a href="furina-guide.html" class="read-more">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse4.mm.bing.net/th/id/OIP.gI4aTuqCXAqxaRQCc6m0NAHaEK?pid=Api&P=0&h=220"><br /></div>
+        </div>
+        <div class="guide-card__body">
+          <span class="guide-tag">Dendro · Sub-DPS</span>
+          <h3>Nahida Quickbloom Guide</h3>
+          <p>Maximize Dendro reactions and Spread damage with this complete Nahida overview.</p>
+          <a href="nahida-guide.html" class="read-more">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://wallpaperaccess.com/full/8594144.png"><br /></div>
+        </div>
+        <div class="guide-card__body">
+          <span class="guide-tag">Anemo · Support</span>
+          <h3>Kazuha Full Guide</h3>
+          <p>The best Anemo support in the game — swirl mechanics, builds, and team comps.</p>
+          <a href="kazuha-guide.html" class="read-more">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse3.mm.bing.net/th/id/OIP.2so24PDtooHY45VNVfJZdwHaDt?pid=Api&P=0&h=220"><br /></div>
+        </div>
+        <div class="guide-card__body">
+          <span class="guide-tag">Geo · Shield</span>
+          <h3>Zhongli Endgame Builds</h3>
+          <p>From budget to bis — all the artifact sets and stat thresholds for the Rex Lapis.</p>
+          <a href="zhongli-guide.html" class="read-more">Read Guide →</a>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-card__img placeholder-img">
+          <div class="placeholder-label"><img src="https://tse4.mm.bing.net/th/id/OIP.vXBulYAAVqoWREWXTM73UQHaEK?pid=Api&P=0&h=220"><br /></div>
+        </div>
+        <div class="guide-card__body">
+          <span class="guide-tag">Electro · DPS</span>
+          <h3>Raiden Shogun 2026</h3>
+          <p>Updated guide for the Engulfing Lightning build and Hypercarry rotation in 4.x.</p>
+          <a href="raiden-guide.html" class="read-more">Read Guide →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BLOG / NEWS SECTION -->
+  <section class="blog-section content-section" id="blog">
+    <div class="section-header">
+      <span class="section-tag">✦ Blog</span>
+      <h2 class="section-title">Latest Articles</h2>
+      <p class="section-sub">News, lore theories, opinion pieces, and more</p>
+    </div>
+    <div class="blog-layout">
+      <div class="blog-main">
+
+        <!-- HERO BLOG POST -->
+        <article class="blog-card blog-card--hero">
+          <div class="blog-card__img placeholder-img">
+            <div class="placeholder-label"><img src="https://tse3.mm.bing.net/th/id/OIP.zWpDAMArPhGWDTWXuEjpQAHaDt?pid=Api&P=0&h=220"><br /></div>
+            <span class="blog-cat">News</span>
+          </div>
+          <div class="blog-card__body">
+            <h3>Version 6.0 Preview: New Nation, New Characters, and Massive Map Expansion</h3>
+            <p>miHoYo teases the next major update arriving with an all-new region, two fresh five-star characters, and sweeping quality-of-life changes to artifact farming. The upcoming patch promises to be the biggest content drop since Fontaine's debut — featuring a sprawling underground cavern system, a revamped commission board, and a story arc that finally ties together the loose threads of the Archon War.</p>
+            <div class="blog-card__meta">
+              <span class="blog-author">By ChronicleEditor</span>
+              <span>April 8, 2025</span>
+              <span class="blog-read">8 min read</span>
+            </div>
+            <a href="blog-version-6.html" class="read-more" style="margin-top:0.6rem;display:inline-block;">Read Full Article →</a>
+          </div>
+        </article>
+
+        <!-- BLOG LIST -->
+        <div class="blog-list">
+
+          <!-- Article 1 -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse3.mm.bing.net/th/id/OIP.oNzz9J2v7_ZSkm_bbNzT-wHaLO?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Lore</span>
+              <h3>Arlecchino's Past: Piecing Together the Knave's Origin Story</h3>
+              <p>Community researchers compile every in-game clue about the Fourth Harbinger's mysterious past — from orphanage records hidden in Fontaine's archives to subtle dialogue callbacks buried across multiple quests.</p>
+              <div class="blog-card__meta"><span>By LoreMaster</span><span>Apr 5</span><span class="blog-read">6 min read</span></div>
+              <a href="article1.html" class="read-more">Read Full Article →</a>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse4.mm.bing.net/th/id/OIP.d7i4O1IAwG0q_R9Q16cawwHaHa?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Opinion</span>
+              <h3>Is Sumeru Still Worth Exploring in 2025?</h3>
+              <p>A veteran traveler's take on revisiting the Dendro nation after two major updates. Spoiler: the hidden questlines are even better the second time around.</p>
+              <div class="blog-card__meta"><span>By WandererW</span><span>Apr 3</span><span class="blog-read">5 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse3.mm.bing.net/th/id/OIP.vkuA3RALvw3pv1sVYcVEwgAAAA?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Tips</span>
+              <h3>10 Resin Management Tips Every F2P Player Should Know</h3>
+              <p>Stop wasting your limited resin — smart farming strategies to maximize daily progress without burning out or missing weekly boss windows.</p>
+              <div class="blog-card__meta"><span>By F2PFighter</span><span>Apr 1</span><span class="blog-read">4 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse4.mm.bing.net/th/id/OIP.nUHlJu_o0zGu6365224P8wHaED?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Event</span>
+              <h3>Echoes of the Deep Event Guide — All Milestones &amp; Rewards</h3>
+              <p>Step-by-step breakdown of every event stage with the fastest route to primogems and the limited furnishing set.</p>
+              <div class="blog-card__meta"><span>By EventHunter</span><span>Mar 30</span><span class="blog-read">7 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 5 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse2.mm.bing.net/th/id/OIP.lSZJJBt3nXec17_fpJFr6gHaFZ?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Tier List</span>
+              <h3>April 2025 Character Tier List — All Roles Ranked</h3>
+              <p>From S-tier carries to niche picks, every character in the current meta ranked with full reasoning, including the newest banner additions to the roster.</p>
+              <div class="blog-card__meta"><span>By MetaMaven</span><span>Apr 3</span><span class="blog-read">10 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 6 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse3.mm.bing.net/th/id/OIP.47ybit5g70Ksk0umyerl3wHaDt?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Lore</span>
+              <h3>The History of Snezhnaya: What We Know So Far</h3>
+              <p>A deep dive into the mysterious Tsaritsa, the Fatui's grand plan, and how the nation of ice fits into the prophecy of the stars — piecing together clues from books, quests, and loading screen text.</p>
+              <div class="blog-card__meta"><span>By FrostQuill</span><span>Mar 20</span><span class="blog-read">9 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 7 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse2.mm.bing.net/th/id/OIP.4UB384wkDBL2tBHuTc-3YgHaEK?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Guide</span>
+              <h3>Fontaine Exploration Checklist: Every Secret You Might Have Missed</h3>
+              <p>Hidden chests, obscure world quests, and underwater puzzles — the ultimate checklist to hit 100% exploration in the nation of Hydro.</p>
+              <div class="blog-card__meta"><span>By ExplorerEst</span><span>Mar 15</span><span class="blog-read">8 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 8 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse1.mm.bing.net/th/id/OIP.EjiuooHh9iYA-zzpSqCO4QHaDt?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Opinion</span>
+              <h3>Why Neuvillette is the Best Pull for New Players in 2025</h3>
+              <p>If you're saving your first 90 pulls and don't know who to go for, here's a clear-eyed case for why the Chief Justice of Fontaine should be your first five-star.</p>
+              <div class="blog-card__meta"><span>By StarterSage</span><span>Mar 10</span><span class="blog-read">5 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 9 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse4.mm.bing.net/th/id/OIP.gI4aTuqCXAqxaRQCc6m0NAHaEK?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Tips</span>
+              <h3>Artifact Sub-Stat Farming: The Math Behind Efficient Rolling</h3>
+              <p>Is it better to farm a specific domain or use the new Sanctifying Elixir system? We break down the numbers so you can stop gambling blindly and start farming smarter.</p>
+              <div class="blog-card__meta"><span>By CalcWiz</span><span>Mar 5</span><span class="blog-read">11 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 10 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse3.mm.bing.net/th/id/OIP.2so24PDtooHY45VNVfJZdwHaDt?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Lore</span>
+              <h3>Zhongli &amp; The Chasm: A Complete Geo Archon Lore Retrospective</h3>
+              <p>From his contract with Osial to his quiet retirement as a funeral consultant — tracing five thousand years of Rex Lapis's history through every piece of in-game text and cutscene.</p>
+              <div class="blog-card__meta"><span>By LoreMaster</span><span>Feb 28</span><span class="blog-read">12 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 11 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse4.mm.bing.net/th/id/OIP.vXBulYAAVqoWREWXTM73UQHaEK?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">News</span>
+              <h3>Version 5.8 Patch Notes Breakdown: What's New, What's Fixed, What's Next</h3>
+              <p>We read every line of the official patch notes so you don't have to — covering the new character, boss tweaks, QoL updates, and the teaser hidden in the loading screen that fans are already theorizing about.</p>
+              <div class="blog-card__meta"><span>By ChronicleEditor</span><span>Feb 20</span><span class="blog-read">6 min read</span></div>
+            </div>
+          </article>
+
+          <!-- Article 12 — NEW -->
+          <article class="blog-list-item">
+            <div class="blog-list-item__img placeholder-img sm">
+              <div class="placeholder-label"><img src="https://tse2.mm.bing.net/th/id/OIP.VSAGlYCv3gu2SxO3nDhySQHaEK?pid=Api&P=0&h=220"><br /></div>
+            </div>
+            <div class="blog-list-item__body">
+              <span class="blog-cat blog-cat--sm">Guide</span>
+              <h3>Spiral Abyss Floor 12 Full Clear — Best Teams for Every Budget</h3>
+              <p>Whether you're running a whale account or a carefully built F2P roster, these rotation guides and team compositions will help you clear 36 stars every reset.</p>
+              <div class="blog-card__meta"><span>By AbyssalAce</span><span>Feb 14</span><span class="blog-read">9 min read</span></div>
+            </div>
+          </article>
+
+        </div><!-- end .blog-list -->
+
+        <!-- LOAD MORE BUTTON -->
+        <div class="blog-load-more">
+          <button class="btn-load-more" id="loadMoreBtn">
+            Load More Articles
+            <span class="btn-arrow-right">→</span>
+          </button>
+        </div>
+
+      </div><!-- end .blog-main -->
+
+      <!-- SIDEBAR -->
+      <aside class="blog-sidebar">
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Popular Tags</h4>
+          <div class="tag-cloud">
+            <a href="#" class="tag">Character Builds</a>
+            <a href="#" class="tag">Tier Lists</a>
+            <a href="#" class="tag">Lore &amp; Story</a>
+            <a href="#" class="tag">Events</a>
+            <a href="#" class="tag">F2P Tips</a>
+            <a href="#" class="tag">Primogems</a>
+            <a href="#" class="tag">Abyss</a>
+            <a href="#" class="tag">Artifacts</a>
+            <a href="#" class="tag">Weapons</a>
+            <a href="#" class="tag">Team Comps</a>
+            <a href="#" class="tag">Sumeru</a>
+            <a href="#" class="tag">Fontaine</a>
+            <a href="#" class="tag">Natlan</a>
+            <a href="#" class="tag">Snezhnaya</a>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Trending Now</h4>
+          <ul class="trending-list">
+            <li><span class="trending-num">01</span><a href="#">Hu Tao vs Lyney — Who to Pull?</a></li>
+            <li><span class="trending-num">02</span><a href="#">Version 6.0 Leaks Roundup</a></li>
+            <li><span class="trending-num">03</span><a href="#">Best Teams for Spiral Abyss 5.x</a></li>
+            <li><span class="trending-num">04</span><a href="#">Artifact Domain Efficiency Guide</a></li>
+            <li><span class="trending-num">05</span><a href="#">Fontaine Exploration Checklist</a></li>
+            <li><span class="trending-num">06</span><a href="#">Neuvillette vs Furina — Best Synergy?</a></li>
+            <li><span class="trending-num">07</span><a href="#">Natlan Nation Preview: What We Know</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Filter by Nation</h4>
+          <div class="nation-filter">
+            <button class="nation-btn active">All</button>
+            <button class="nation-btn">Mondstadt</button>
+            <button class="nation-btn">Liyue</button>
+            <button class="nation-btn">Inazuma</button>
+            <button class="nation-btn">Sumeru</button>
+            <button class="nation-btn">Fontaine</button>
+            <button class="nation-btn">Natlan</button>
+            <button class="nation-btn">Snezhnaya</button>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4 class="widget-title">About the Author</h4>
+          <div class="author-card">
+            <div class="author-avatar">TC</div>
+            <div class="author-info">
+              <strong class="author-name">ChronicleEditor</strong>
+              <p class="author-bio">Veteran Traveler since Day 1. AR 60. Passionate about lore, F2P theory, and helping newcomers find their footing in Teyvat.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <h4 class="widget-title">Quick Stats</h4>
+          <div class="sidebar-stats">
+            <div class="sidebar-stat">
+              <span class="sidebar-stat__num">120+</span>
+              <span class="sidebar-stat__label">Articles Published</span>
+            </div>
+            <div class="sidebar-stat">
+              <span class="sidebar-stat__num">50K+</span>
+              <span class="sidebar-stat__label">Monthly Readers</span>
+            </div>
+            <div class="sidebar-stat">
+              <span class="sidebar-stat__num">6</span>
+              <span class="sidebar-stat__label">Nations Covered</span>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-section content-section" id="about">
+    <div class="section-header">
+      <span class="section-tag">✦ About</span>
+      <h2 class="section-title">About Teyvat Chronicle</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-lead">TeyvatChronicle is a personal fansite created to help fellow Travelers explore and understand the world of Teyvat. What started as my own way of organizing guides and notes has grown into a space where I share insights, tips, and experiences from my journey in Genshin Impact.</p>
+        <p>Founded in 2026, TeyvatChronicle has become a reliable source for character guides, event walkthroughs, and lore discussions—all written from my own gameplay and research. Every piece of content reflects my dedication to the game and my goal of making things easier for others.</p>
+        <p>Whether you're just beginning your adventure in Mondstadt or pushing through the toughest Spiral Abyss challenges, I've created content to support you every step of the way.</p>
+      </div>
+      <div class="about-img placeholder-img about-placeholder">
+        <div class="placeholder-label"><img src="https://tse4.mm.bing.net/th/id/OIP.2qURG1ueO3wFC0ho_SapeQHaEK?pid=Api&P=0&h=220"><br /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">✦</span>
+            <span class="logo-text">Teyvat Chronicle</span>
+          </div>
+          <p class="footer-tagline">Your Personal trusted companion across all seven nations of Teyvat.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Discord">◈</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="social-link" aria-label="Reddit">◉</a>
+          </div>
+        </div>
+
+        <div class="footer-cols">
+
+          <div class="footer-col">
+            <h5 class="footer-col__title">Navigation</h5>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#guides">Guides</a></li>
+              <li><a href="#blog">Blog</a></li>
+              <li><a href="#about">About</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5 class="footer-col__title">Popular Guides</h5>
+            <ul>
+              <li><a href="neuvillette-guide.html">Neuvillette</a></li>
+              <li><a href="furina-guide.html">Furina</a></li>
+              <li><a href="nahida-guide.html">Nahida</a></li>
+              <li><a href="kazuha-guide.html">Kazuha</a></li>
+              <li><a href="zhongli-guide.html">Zhongli</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5 class="footer-col__title">Site Info</h5>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Use</a></li>
+              <li><a href="#">Contribute</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5 class="footer-col__title">Contact</h5>
+            <ul class="footer-contact">
+              <li>📧 <a href="mailto:hello@teyvatchronicle.com">hello@teyvatchronicle.com</a></li>
+              <li>💬 <a href="#">Join our Discord</a></li>
+              <li>🕐 Learn More About Teyvat</li>
+              <li>🌐 All regions supported</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Teyvat Chronicle. All rights reserved. Fan site — not affiliated with miHoYo / HoYoverse.</p>
+        <p class="footer-disclaimer">Genshin Impact is a trademark of HoYoverse. All game assets belong to their respective owners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="ex3.js"></script>
+</body>
+</html>
